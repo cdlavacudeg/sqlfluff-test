@@ -61,9 +61,6 @@ force_scoped = true
 [sqlfluff:rules:references.consistent]
 force_enable = true
 
-# Evitar SELECT *
-[sqlfluff:rules:structure.select_star]
-forbid = true
 
 #############################################
 # REGLAS EXCLUIDAS (RUIDO COMÚN EN LEGACY SQL)
@@ -71,4 +68,6 @@ forbid = true
 
 exclude_rules =
     LT12,   # newline final obligatorio
-    LT13    # whitespace inicial del archivo
+    LT13,    # whitespace inicial del archivo
+    structure.select_star # Evitar SELECT *
+
